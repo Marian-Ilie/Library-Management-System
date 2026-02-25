@@ -1,0 +1,142 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>qml;cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>qrc;rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Form Files">
+      <UniqueIdentifier>{99349809-55BA-4b9d-BF79-8FDBB0286EB3}</UniqueIdentifier>
+      <Extensions>ui</Extensions>
+    </Filter>
+    <Filter Include="Translation Files">
+      <UniqueIdentifier>{639EADAA-A684-42e4-A9AD-28FC9BCB8F7C}</UniqueIdentifier>
+      <Extensions>ts</Extensions>
+    </Filter>
+    <Filter Include="model">
+      <UniqueIdentifier>{f28425d2-ce85-429d-a882-572683c1ca0e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="repository">
+      <UniqueIdentifier>{0e93d1ff-e643-459e-a40b-be1cd9efadd0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="controller">
+      <UniqueIdentifier>{ca709848-2773-43e2-a5e1-5271d77b2a4b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ui">
+      <UniqueIdentifier>{0980f5fe-8d89-438a-b5c6-31da131966ee}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="tests">
+      <UniqueIdentifier>{596bc895-9da3-4adb-a198-0983b145af70}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="commands">
+      <UniqueIdentifier>{86628032-d4f9-4b24-9f97-d6867cd47eba}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="filters">
+      <UniqueIdentifier>{1f82ba88-cf47-4c96-92a2-a3f72ee368b5}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <QtRcc Include="LibraryManagementSystem.qrc">
+      <Filter>Resource Files</Filter>
+    </QtRcc>
+    <QtUic Include="LibraryManagementSystem.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+    <ClCompile Include="LibraryManagementSystem.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="model\Book.cpp">
+      <Filter>model</Filter>
+    </ClCompile>
+    <ClCompile Include="repository\CSVRepository.cpp">
+      <Filter>repository</Filter>
+    </ClCompile>
+    <ClCompile Include="repository\JSONRepository.cpp">
+      <Filter>repository</Filter>
+    </ClCompile>
+    <ClCompile Include="controller\LibraryController.cpp">
+      <Filter>controller</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\TestController.cpp">
+      <Filter>tests</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\TestFiltering.cpp">
+      <Filter>tests</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\TestRepository.cpp">
+      <Filter>tests</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\TestUndoRedo.cpp">
+      <Filter>tests</Filter>
+    </ClCompile>
+    <ClCompile Include="commands\AddBookCommand.cpp">
+      <Filter>commands</Filter>
+    </ClCompile>
+    <ClCompile Include="commands\RemoveBookCommand.cpp">
+      <Filter>commands</Filter>
+    </ClCompile>
+    <ClCompile Include="commands\UpdateBookCommand.cpp">
+      <Filter>commands</Filter>
+    </ClCompile>
+    <ClCompile Include="filters\FilterByAuthor.cpp">
+      <Filter>filters</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="model\Book.h">
+      <Filter>model</Filter>
+    </ClInclude>
+    <ClInclude Include="repository\CSVRepository.h">
+      <Filter>repository</Filter>
+    </ClInclude>
+    <ClInclude Include="repository\JSONRepository.h">
+      <Filter>repository</Filter>
+    </ClInclude>
+    <ClInclude Include="controller\LibraryController.h">
+      <Filter>controller</Filter>
+    </ClInclude>
+    <ClInclude Include="repository\Repository.h">
+      <Filter>repository</Filter>
+    </ClInclude>
+    <ClInclude Include="commands\AddBookCommand.h">
+      <Filter>commands</Filter>
+    </ClInclude>
+    <ClInclude Include="commands\Command.h">
+      <Filter>commands</Filter>
+    </ClInclude>
+    <ClInclude Include="commands\RemoveBookCommand.h">
+      <Filter>commands</Filter>
+    </ClInclude>
+    <ClInclude Include="commands\UpdateBookCommand.h">
+      <Filter>commands</Filter>
+    </ClInclude>
+    <ClInclude Include="filters\Filter.h">
+      <Filter>filters</Filter>
+    </ClInclude>
+    <ClInclude Include="filters\FilterByAuthor.h">
+      <Filter>filters</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <QtMoc Include="LibraryManagementSystem.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="books.csv" />
+    <None Include="books.json" />
+  </ItemGroup>
+</Project>

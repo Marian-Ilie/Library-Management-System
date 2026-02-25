@@ -1,0 +1,32 @@
+[
+    {
+        "author": "Martin Fowler",
+        "isbn": "9780201485677",
+        "title": "Refactoring",
+        "year": 1999
+    },
+    {
+        "author": "Andrew Hunt",
+        "isbn": "9780135957059",
+        "title": "The Pragmatic Programmer",
+        "year": 1999
+    },
+    {
+        "author": "Robert C. Martin",
+        "isbn": "9780132350884",
+        "title": "Clean Code",
+        "year": 2008
+    },
+    {
+        "author": "Erich Gamma",
+        "isbn": "9780201633610",
+        "title": "Design Patterns",
+        "year": 1994
+    },
+    {
+        "author": "Jhon G",
+        "isbn": "889973763693",
+        "title": "Big Fish Walter",
+        "year": 2013
+    }
+]

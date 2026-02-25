@@ -1,0 +1,7 @@
+.vs/
+*.ipch
+*.db
+*.sdf
+x64/
+Debug/
+Release/
